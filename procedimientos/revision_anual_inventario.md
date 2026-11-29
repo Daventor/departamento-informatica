@@ -14,6 +14,7 @@ Anual y al finalizar el año natural.
 2. Revisar y registrar la relación de las pantallas de los equipos.
 3. Revisar y registrar la relación de equipos portátiles.
 4. Revisar y registrar la relación de impresoras.
+5. Revisar y registrar la relación de teclados.
 
 ## 5. Registro
-Cada equipo quedará registrado en la herramienta desarrollada al efecto.
+Cada equipo quedará registrado en la herramienta desarrollada al efecto, con indicación de la fecha de inventario.
