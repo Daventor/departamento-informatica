@@ -26,3 +26,14 @@ Se aplica al activar una cuenta, al solicitar la recuperación del acceso o en c
 ## 5. Registro
 
 Soporte anotará en el ticket la fecha, la cuenta afectada, el motivo, la actuación realizada y el resultado. Cerrará el ticket cuando el titular confirme el acceso. El registro debe excluir contraseñas, códigos de verificación y enlaces de recuperación.
+
+### Ejemplo de ticket de recuperación de acceso
+
+| Campo | Ejemplo ficticio |
+| --- | --- |
+| Fecha | 30/11/2026 |
+| Cuenta afectada | usuario.pruebas |
+| Motivo | El titular ha olvidado la contraseña del portal corporativo. |
+| Actuación | A las 09:10, soporte verificó la identidad del titular y le envió un enlace de un solo uso. |
+| Resultado | A las 09:18, el titular confirmó que había cambiado la contraseña y accedido al portal. |
+| Estado | Cerrado tras la confirmación del titular. |
