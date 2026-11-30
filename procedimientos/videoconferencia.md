@@ -28,3 +28,39 @@ Este procedimiento consigue la preparación de una sala de videoconferencia tras
 9. Dejar la sala ordenada: mandos disponibles, cables conectados y sala identificada con la reserva.
 10. Registrar la preparación realizada y comunicar las incidencias al supervisor.
 11. Tras la reunión, apagar el equipo, restablecer la configuración inicial y dejar constancia de cualquier problema detectado.
+
+
+## 5. Lista de comprobaciones
+
+### Solicitud y reserva
+
+- [ ] La solicitud está registrada con fecha, hora, duración y número de participantes.
+- [ ] La sala figura reservada en el calendario sin solapamientos.
+- [ ] El enlace de la reunión está creado y enviado al solicitante.
+
+### Equipos
+
+- [ ] Pantallas encendidas y mostrando imagen.
+- [ ] Códec o PC de la sala encendido y con la sesión iniciada.
+- [ ] Cámara encendida, enfocada y con el encuadre correcto.
+- [ ] Micrófonos encendidos, con pilas o carga suficientes y sin silenciar.
+- [ ] Altavoces con el volumen adecuado.
+- [ ] Mando a distancia y periféricos disponibles en la sala.
+
+### Conexión
+
+- [ ] La red funciona y hay acceso a Internet.
+- [ ] El acceso a la plataforma de videoconferencia funciona.
+- [ ] Se ha entrado en la reunión de prueba con el enlace del solicitante.
+
+### Audio, vídeo y contenido
+
+- [ ] La imagen de la cámara se ve nítida y sin retardo.
+- [ ] El audio se oye en ambos sentidos, sin eco ni ruidos.
+- [ ] El uso compartido de pantalla funciona y se ve con buena resolución.
+
+### Cierre
+
+- [ ] La sala está ordenada y los cables están conectados.
+- [ ] La preparación queda registrada y las incidencias comunicadas al supervisor.
+- [ ] Tras la reunión, el equipo está apagado y la configuración restablecida.
