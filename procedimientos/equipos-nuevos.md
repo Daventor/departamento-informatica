@@ -16,3 +16,6 @@ Cada incorporacion, en el momento de la compra.
 
 ## 5. Registro
 Anotar el alta en el registro de cuentas con fecha y tecnico.
+
+## 6. Comprobaciones
+Comprobar que el equipo coincide con la descripción de la factura
