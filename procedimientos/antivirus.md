@@ -47,17 +47,17 @@ Cada análisis deberá quedar registrado en un documento o sistema de gestión de i
 
 Se recomienda incluir los siguientes datos:
 
-Campo                                Información que debe registrarse
-
-- Fecha y hora                       Momento de inicio y finalización del análisis.
-- Equipo analizado                   Nombre o identificador del ordenador o servidor.
-- Usuario responsable                Técnico que ha supervisado o realizado la ejecución.
-- Antivirus utilizado                Nombre, versión y estado de actualización.
-- Tipo de análisis                   Rápido, completo o extraordinario.
-- Resultado                          Análisis correcto, incompleto o con incidencias.
-- Amenazas detectadas                Número y tipo de amenazas encontradas.
-- Acciones realizadas                Cuarentena, eliminación, desinfección o medidas adicionales.
-- Incidencias                        Problemas encontrados durante el análisis.
-- Observaciones                      Recomendaciones o actuaciones pendientes.
+|  Campo  |  Información que debe registrarse  |
+|  ---  |  ---  |
+|  Fecha y hora  |  Momento de inicio y finalización del análisis  |
+|  Equipo analizado  |  Nombre o identificador del ordenador o servidor  |
+|  Usuario responsable  |  Técnico que ha supervisado o realizado la ejecución  |
+|  Antivirus utilizado  |  Nombre, versión y estado de actualización  |
+|  Tipo de análisis  |  Rápido, completo o extraordinario  |
+|  Resultado  |  Análisis correcto, incompleto o con incidencias  |
+|  Amenazas detectadas  |  Número y tipo de amenazas encontradas  |
+|  Acciones realizadas  |  Cuarentena, eliminación, desinfección o medidas adicionales  |
+|  Incidencias  |  Problemas encontrados durante el análisis  |
+|  Observaciones  |  Recomendaciones o actuaciones pendientes  |
 
 Es conveniente que el registro sea electrónico, esté centralizado, tenga acceso restringido y se conserve durante el periodo establecido por la política de seguridad de la corporación.
