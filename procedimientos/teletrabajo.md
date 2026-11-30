@@ -51,9 +51,19 @@ Las actividades relacionadas con el teletrabajo quedarán documentadas mediante l
 Para garantizar un entorno de teletrabajo seguro y saludable, los empleados deberán cumplir las siguientes medidas:
 - Ergonomía: Mantener una postura adecuada, utilizar una silla y una mesa apropiadas y colocar la pantalla a una altura que evite molestias físicas.
 - Iluminación: Disponer de iluminación suficiente para evitar la fatiga visual durante la jornada laboral.
-Pausas: Realizar descansos periódicos para reducir la fatiga física y mental.
+- Pausas: Realizar descansos periódicos para reducir la fatiga física y mental.
 - Seguridad informática: Mantener actualizados los dispositivos, utilizar contraseñas seguras y evitar conectarse a redes Wi-Fi públicas sin las medidas de protección adecuadas.
 - Protección de datos: No dejar documentos confidenciales a la vista de personas ajenas a la organización y bloquear el equipo cuando no se esté utilizando.
 - Comunicación de incidencias: Informar al responsable correspondiente de cualquier accidente, problema de seguridad o situación que pueda afectar al desarrollo del trabajo.
 
 La empresa facilitará información y recomendaciones para prevenir riesgos laborales y garantizar la seguridad de los empleados durante el desempeño de sus funciones a distancia.
+
+## 7. Preparación de equipos antes de la entrega
+
+Antes de entregar los equipos destinados al teletrabajo, se realizan las siguientes tareas para garantizar su seguridad y correcto funcionamiento:
+
+- VPN: Configuración y comprobación del acceso seguro a la red corporativa.
+- Cifrado del disco: Activación del cifrado para proteger la información almacenada.
+- Antivirus: Instalación, actualización y verificación de la protección antivirus.
+- Actualizaciones: Instalación de las últimas actualizaciones del sistema operativo y aplicaciones.
+- Prueba de conexión: Realización de una prueba de conexión con el empleado para verificar el acceso a los recursos corporativos y el correcto funcionamiento del equipo.
