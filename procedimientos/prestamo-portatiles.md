@@ -15,6 +15,7 @@ Cada incorporación, con al menos dos días de antelación.
 3. Instaler sistema operativo.
 4. Crear usuario.
 5. Instalar el software necesario en base al perfil del usuario.
+6. Configurar el acceso mediante VPN.
 
 ## 5. Registro
 Anotar la entrega del equipo en el inventario de equipos con fecha y técnico.
