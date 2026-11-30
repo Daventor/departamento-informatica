@@ -1,4 +1,4 @@
-Procedimiento de cortes del suministro electrico
+# Procedimiento de cortes del suministro electrico
 
 ## 1. Objetivo
 
