@@ -1,0 +1,30 @@
+# Procedimiento de preparación de salas de videoconferencia
+
+## 1. Objetivo
+
+Este procedimiento consigue la preparación de una sala de videoconferencia tras su solicitud, de forma que el equipo y la conexión estén verificados y operativos antes del inicio de la reunión.
+
+## 2. Responsables
+
+- **Ejecuta:** técnico de sistemas o personal de soporte de la sala.
+- **Supervisa:** responsable del servicio de videoconferencia, que valida que la sala queda lista y atiende las incidencias.
+
+## 3. Frecuencia o momento
+
+- Cada vez que se recibe una solicitud de uso de la sala.
+- La preparación se realiza como mínimo 30 minutos antes de la hora de inicio de la reunión.
+- Para reuniones críticas o con participantes externos, la víspera.
+
+## 4. Pasos
+
+1. Recibir y registrar la solicitud: fecha, hora, duración, número de participantes y plataforma a utilizar.
+2. Comprobar que la sala está libre en el calendario de reservas y confirmarla al solicitante.
+3. Crear la reunión o enlace de conexión en la plataforma indicada y enviarlo al solicitante.
+4. Encender el equipo de la sala (pantallas, códec o PC, cámara, micrófonos y altavoces).
+5. Verificar la conexión de red y que el acceso a la plataforma funciona.
+6. Probar la imagen de la cámara y el encuadre de la sala.
+7. Probar el audio: nivel de micrófonos, volumen de altavoces y ausencia de eco.
+8. Probar el uso compartido de pantalla con un portátil o con el equipo de la sala.
+9. Dejar la sala ordenada: mandos disponibles, cables conectados y sala identificada con la reserva.
+10. Registrar la preparación realizada y comunicar las incidencias al supervisor.
+11. Tras la reunión, apagar el equipo, restablecer la configuración inicial y dejar constancia de cualquier problema detectado.
