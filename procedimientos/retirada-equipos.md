@@ -15,12 +15,13 @@ Técnico del CAU: Responsable del departamento.
                                                               
 ## 4. Pasos                                                   
 1. Recibir la solicitud firmada por la unidad.             
-2. Crear la cuenta en el directorio.                       
-3. Asignar los grupos.
+2. Copia de los datos del usuario y borrado seguro del disco.                       
+3. Baja del equipo en el inventario.
 4. Retirar los equipos antiguos.             
                                                               
                                                               
 ## 5. Registro                                                
-Anotar el alta en el registro de cuentas con fecha y técnico.
+1.Entrega al gestor de residuos o traslado al almacén.
+2.Anote la retirada en el inventario con fecha, equipo y técnico.
 
 Una vez retirados todos los equipos antiguos, trasladarlos al sotano.
