@@ -1,21 +1,22 @@
-# Procedimiento de Mantemimiento equipos
+# Procedimiento de Mantenimiento equipos
 
 ## 1. Objetivo
-Para qué sirve el procedimiento y a quién afecta.
+
+Creación de un sistema para el mantemimiento de equipos de la Entidad
 
 ## 2. Responsables
-Quién lo ejecuta y quién lo supervisa.
+Responsables: Jefe de Sección 
 
 ## 3. Frecuencia o momento
-Cuándo se realiza.
+Se debe revisar el listado cada 6 meses
 
 ## 4. Pasos
-1. Paso 1
-2. Paso 2
-3. Paso 3
+1. Listado con los equipos de cada Sección
+2. Registro de los mismos en el sistema de inventariado
+3. Revisión periódica
 
 ## 5. Registro
-Cómo se documenta lo que se ha hecho.
+Documentación de cada equipo:
 
-## 6. Fecha
-Fecha
+Usuario, área, finalidad
+
