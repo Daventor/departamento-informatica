@@ -9,6 +9,7 @@ Técnico de sistemas; supervisa el responsable del departamento.
 
 ## 3. Frecuencia o momento
 Cada vez que se solicite un alta, modificación o retirada de permisos de acceso a una carpeta compartida.
+Cada seis meses debe gestionarla el usuario administrador
 
 
 ## 4. Pasos
