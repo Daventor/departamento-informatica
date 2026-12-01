@@ -20,3 +20,13 @@ Cada solicitud de acceso, con al menos dos días de antelación. Revisión peri�
 
 ## 5. Registro
 Anotar el acceso en el registro de accesos VPN con fecha, técnico, persona usuaria, perfil concedido, fecha de caducidad (si procede) y autorizante. Registrar también las revisiones y las bajas o revocaciones.
+
+## 6. Comprobaciones
+- La solicitud está firmada y autorizada por el responsable del departamento.
+- La cuenta pertenece únicamente al grupo VPN que corresponde a su perfil, sin permisos adicionales.
+- El segundo factor de autenticación está activo y probado.
+- La conexión funciona y se accede solo a los recursos autorizados; el acceso a los demás queda bloqueado.
+- El equipo desde el que se conecta es el autorizado y cumple los requisitos (sistema actualizado, antivirus activo).
+- Las credenciales y el método de registro del segundo factor se han entregado por canales distintos.
+- El acceso queda anotado en el registro con todos sus datos y, si es temporal, con fecha de caducidad.
+- En las revisiones semestrales, se revocan los accesos caducados, sin uso o de personas que ya no los necesitan.
