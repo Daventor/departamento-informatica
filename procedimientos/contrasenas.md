@@ -23,6 +23,12 @@ Se aplica al activar una cuenta, al solicitar la recuperación del acceso o en c
 5. Si sospechas que alguien conoce tu contraseña, avisa de inmediato a soporte. El equipo revocará las sesiones abiertas y coordinará el cambio de contraseña.
 6. Después del cambio, inicia sesión de nuevo y confirma a soporte que has recuperado el acceso.
 
+### Bloqueo por intentos fallidos
+
+Tras cinco intentos consecutivos con una contraseña incorrecta, la cuenta queda bloqueada durante 15 minutos. Al terminar ese plazo, se desbloquea automáticamente y el titular puede volver a iniciar sesión.
+
+Si el bloqueo persiste o el titular no reconoce los intentos, debe contactar con soporte. Soporte verificará su identidad, revisará los intentos de acceso y, si procede, desbloqueará la cuenta y registrará la actuación en el ticket.
+
 ## 5. Registro
 
 Soporte anotará en el ticket la fecha, la cuenta afectada, el motivo, la actuación realizada y el resultado. Cerrará el ticket cuando el titular confirme el acceso. El registro debe excluir contraseñas, códigos de verificación y enlaces de recuperación.
