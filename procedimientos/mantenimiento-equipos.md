@@ -16,3 +16,6 @@ Cuándo se realiza.
 
 ## 5. Registro
 Cómo se documenta lo que se ha hecho.
+
+## 6. Fecha
+Fecha
