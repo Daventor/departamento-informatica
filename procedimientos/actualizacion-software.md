@@ -1,14 +1,15 @@
-# Procedimiento de actualizacion-software
+# Procedimiento de actualización de software
 
 ## 1. Objetivo
 Pasos para actualizar con segurida el software.
 
 ## 2. Responsables
-Revisa: Sara MC
-Ejecuta: Oscar RM
+Revisa: Jefe/a del Servicio de Explotación y Sistemas
+Ejecuta: Técnico de Sistemas asignado al CAU
 
 ## 3. Frecuencia o momento
-Cuándo se realiza.
+
+Cada 6 meses o cuando se lance una actualización de seguridad urgente.
 
 ## 4. Pasos
 
@@ -18,7 +19,7 @@ Cuándo se realiza.
 4. Test
 5. Documentar mejoras aportadas
 
-## 4. Comprobaciones
+## 5. Comprobaciones
 
 Realizar test básicos en desarrollo antes de proceder a lanzar la actualización en producción.
 
