@@ -64,3 +64,13 @@ Este procedimiento consigue la preparación de una sala de videoconferencia tras
 - [ ] La sala está ordenada y los cables están conectados.
 - [ ] La preparación queda registrada y las incidencias comunicadas al supervisor.
 - [ ] Tras la reunión, el equipo está apagado y la configuración restablecida.
+
+## 6. Registro
+
+Para registrar los detalles del registro de la sala se utilizará la aplicación de ticketing corporativa. En ella habrá que registrar como mínimo:
+
+- El nombre del técnico que ha realizado la preparación.
+- El número de la sala que se ha preparado.
+- El nombre del solicitante.
+- La fecha y la hora previstas para la sesión.
+- Los incidentes surgidos durante la sesión.
